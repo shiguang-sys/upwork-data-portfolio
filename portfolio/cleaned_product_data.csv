@@ -1,0 +1,201 @@
+product_id,product_name,price,date_added,category,stock_count
+PROD-1,Item Number 1,715.24,2025-12-28,Books,5
+PROD-10,Item Number 10,1051.55,2023-12-12,Home & Garden,0
+PROD-100,Item Number 100,13.9,2024-12-26,Clothing,44
+PROD-101,Item Number 101,918.88,2025-12-28,Home & Garden,5
+PROD-102,Item Number 102,0.0,2024-10-10,Books,0
+PROD-103,Item Number 103,1885.91,2023-09-19,Home & Garden,25
+PROD-104,Item Number 104,1519.35,2025-12-28,Books,0
+PROD-105,Item Number 105,246.32,2024-02-05,Electronics,0
+PROD-106,Item Number 106,972.2,2024-07-05,Books,0
+PROD-107,Item Number 107,92.43,2024-01-17,Home & Garden,0
+PROD-108,Item Number 108,1228.3,2024-11-10,Books,61
+PROD-109,Item Number 109,1968.66,2025-12-28,Electronics,0
+PROD-11,Item Number 11,1575.6,2024-08-07,Electronics,46
+PROD-110,Item Number 110,791.54,2025-12-28,Clothing,0
+PROD-111,Item Number 111,549.06,2025-12-28,Home & Garden,0
+PROD-112,Item Number 112,957.76,2025-08-11,Books,5
+PROD-113,Item Number 113,1426.68,2023-05-27,Books,0
+PROD-114,Item Number 114,1288.77,2025-12-28,Books,6
+PROD-115,Item Number 115,0.0,2025-12-28,Clothing,1
+PROD-116,Item Number 116,520.05,2025-12-28,Home & Garden,5
+PROD-117,Item Number 117,618.43,2023-01-23,Electronics,5
+PROD-118,Item Number 118,1449.18,2025-06-16,Clothing,0
+PROD-119,Item Number 119,1840.86,2024-02-03,Books,92
+PROD-12,Item Number 12,468.86,2023-04-19,Home & Garden,0
+PROD-120,Item Number 120,1844.55,2025-12-28,Books,5
+PROD-121,Item Number 121,696.43,2024-04-19,Books,100
+PROD-122,Item Number 122,1233.13,2025-12-28,Electronics,0
+PROD-123,Item Number 123,520.29,2025-12-28,Home & Garden,28
+PROD-124,Item Number 124,0.0,2025-10-05,Clothing,0
+PROD-125,Item Number 125,1981.98,2025-12-28,Clothing,5
+PROD-126,Item Number 126,164.53,2025-06-16,Electronics,5
+PROD-127,Item Number 127,1964.36,2023-06-09,Books,0
+PROD-128,Item Number 128,91.69,2023-03-25,Clothing,0
+PROD-129,Item Number 129,1717.6,2025-03-06,Electronics,0
+PROD-13,Item Number 13,1757.1,2025-06-21,Electronics,0
+PROD-130,Item Number 130,1058.19,2025-12-28,Electronics,5
+PROD-131,Item Number 131,258.2,2023-03-27,Clothing,0
+PROD-132,Item Number 132,0.0,2023-08-12,Home & Garden,0
+PROD-133,Item Number 133,696.69,2025-12-28,Books,38
+PROD-134,Item Number 134,1023.57,2025-06-07,Electronics,8
+PROD-135,Item Number 135,846.86,2025-12-28,Home & Garden,45
+PROD-136,Item Number 136,378.12,2023-12-25,Home & Garden,0
+PROD-137,Item Number 137,1770.85,2025-12-28,Clothing,0
+PROD-138,Item Number 138,977.81,2025-12-28,Home & Garden,0
+PROD-139,Item Number 139,1204.74,2025-12-28,Clothing,42
+PROD-14,Item Number 14,0.0,2025-12-28,Home & Garden,0
+PROD-140,Item Number 140,683.8,2025-03-22,Clothing,93
+PROD-141,Item Number 141,932.13,2025-12-28,Books,5
+PROD-142,Item Number 142,0.0,2024-01-08,Clothing,5
+PROD-143,Item Number 143,1273.11,2024-08-24,Books,63
+PROD-144,Item Number 144,0.0,2025-12-28,Books,34
+PROD-145,Item Number 145,145.48,2025-12-28,Home & Garden,0
+PROD-146,Item Number 146,757.02,2025-07-24,Home & Garden,0
+PROD-147,Item Number 147,0.0,2025-12-28,Home & Garden,5
+PROD-148,Item Number 148,1774.51,2025-12-28,Clothing,0
+PROD-149,Item Number 149,1450.6,2023-12-06,Home & Garden,5
+PROD-15,Item Number 15,696.76,2025-12-28,Home & Garden,0
+PROD-150,Item Number 150,559.59,2023-09-02,Home & Garden,0
+PROD-151,Item Number 151,775.44,2025-01-25,Electronics,0
+PROD-152,Item Number 152,1057.95,2024-05-02,Books,44
+PROD-153,Item Number 153,538.74,2023-05-12,Clothing,5
+PROD-154,Item Number 154,1790.58,2023-05-16,Clothing,0
+PROD-155,Item Number 155,1931.24,2025-12-28,Electronics,5
+PROD-156,Item Number 156,1591.83,2025-12-28,Clothing,39
+PROD-157,Item Number 157,164.11,2023-04-20,Electronics,0
+PROD-158,Item Number 158,178.77,2025-12-28,Clothing,5
+PROD-159,Item Number 159,1172.67,2025-12-28,Books,53
+PROD-16,Item Number 16,1087.43,2025-12-28,Home & Garden,0
+PROD-160,Item Number 160,0.0,2025-12-28,Electronics,5
+PROD-161,Item Number 161,0.0,2024-11-05,Electronics,5
+PROD-162,Item Number 162,0.0,2025-10-03,Electronics,5
+PROD-163,Item Number 163,355.77,2025-12-28,Books,0
+PROD-164,Item Number 164,1858.82,2025-05-03,Books,5
+PROD-165,Item Number 165,1340.74,2025-12-28,Clothing,5
+PROD-166,Item Number 166,1884.29,2024-10-15,Books,0
+PROD-167,Item Number 167,542.64,2025-12-28,Clothing,0
+PROD-168,Item Number 168,1266.36,2025-12-28,Home & Garden,0
+PROD-169,Item Number 169,1845.94,2025-12-28,Clothing,0
+PROD-17,Item Number 17,1671.14,2025-12-28,Electronics,5
+PROD-170,Item Number 170,699.3,2024-01-02,Clothing,5
+PROD-171,Item Number 171,691.08,2024-07-28,Electronics,5
+PROD-172,Item Number 172,1179.81,2025-12-28,Home & Garden,91
+PROD-173,Item Number 173,1433.69,2025-12-28,Electronics,0
+PROD-174,Item Number 174,1401.98,2025-12-28,Clothing,0
+PROD-175,Item Number 175,933.56,2025-12-28,Electronics,0
+PROD-176,Item Number 176,899.22,2023-04-28,Electronics,0
+PROD-177,Item Number 177,153.87,2025-10-15,Clothing,0
+PROD-178,Item Number 178,536.71,2025-12-28,Books,71
+PROD-179,Item Number 179,844.21,2025-07-21,Clothing,5
+PROD-18,Item Number 18,1114.32,2023-07-13,Home & Garden,0
+PROD-180,Item Number 180,48.25,2025-12-28,Electronics,0
+PROD-181,Item Number 181,1201.06,2023-11-08,Electronics,0
+PROD-182,Item Number 182,0.0,2025-12-28,Clothing,5
+PROD-183,Item Number 183,721.62,2025-12-28,Books,0
+PROD-184,Item Number 184,1149.37,2025-12-28,Electronics,0
+PROD-185,Item Number 185,1399.97,2025-02-01,Electronics,0
+PROD-186,Item Number 186,912.06,2025-04-26,Books,1
+PROD-187,Item Number 187,279.25,2024-09-20,Books,0
+PROD-188,Item Number 188,0.0,2025-07-28,Electronics,5
+PROD-189,Item Number 189,613.48,2024-05-21,Clothing,82
+PROD-19,Item Number 19,1340.54,2025-12-28,Home & Garden,0
+PROD-190,Item Number 190,1731.51,2025-01-02,Books,36
+PROD-191,Item Number 191,1224.99,2023-02-22,Clothing,5
+PROD-192,Item Number 192,1364.36,2025-01-19,Electronics,25
+PROD-193,Item Number 193,611.76,2024-12-22,Books,5
+PROD-194,Item Number 194,1551.74,2024-11-06,Home & Garden,0
+PROD-195,Item Number 195,601.89,2023-12-10,Electronics,5
+PROD-196,Item Number 196,1199.25,2025-03-28,Books,5
+PROD-197,Item Number 197,1211.93,2023-07-18,Clothing,0
+PROD-198,Item Number 198,1952.85,2024-05-25,Clothing,0
+PROD-199,Item Number 199,406.49,2025-12-28,Books,88
+PROD-2,Item Number 2,1630.34,2025-12-28,Electronics,0
+PROD-20,Item Number 20,1341.87,2023-11-27,Electronics,0
+PROD-200,Item Number 200,986.71,2025-12-28,Home & Garden,5
+PROD-21,Item Number 21,762.69,2024-10-20,Electronics,34
+PROD-22,Item Number 22,341.33,2025-12-28,Clothing,5
+PROD-23,Item Number 23,1481.55,2023-08-08,Home & Garden,57
+PROD-24,Item Number 24,0.0,2025-12-28,Electronics,0
+PROD-25,Item Number 25,1837.44,2024-03-22,Home & Garden,0
+PROD-26,Item Number 26,0.0,2025-12-28,Electronics,0
+PROD-27,Item Number 27,1963.07,2025-12-28,Home & Garden,5
+PROD-28,Item Number 28,801.49,2025-12-28,Electronics,0
+PROD-29,Item Number 29,663.93,2025-12-28,Clothing,0
+PROD-3,Item Number 3,27.51,2023-12-24,Clothing,5
+PROD-30,Item Number 30,159.96,2025-12-28,Electronics,5
+PROD-31,Item Number 31,415.78,2023-04-19,Home & Garden,5
+PROD-32,Item Number 32,136.67,2024-10-20,Clothing,5
+PROD-33,Item Number 33,1108.46,2024-02-27,Electronics,73
+PROD-34,Item Number 34,458.17,2023-11-21,Home & Garden,0
+PROD-35,Item Number 35,1135.72,2025-12-28,Electronics,5
+PROD-36,Item Number 36,421.04,2023-11-07,Books,67
+PROD-37,Item Number 37,1694.53,2025-07-21,Electronics,0
+PROD-38,Item Number 38,1319.62,2025-02-13,Books,0
+PROD-39,Item Number 39,0.0,2024-02-17,Home & Garden,0
+PROD-4,Item Number 4,1343.35,2024-07-15,Clothing,5
+PROD-40,Item Number 40,1966.57,2023-02-04,Clothing,0
+PROD-41,Item Number 41,292.32,2023-07-22,Books,28
+PROD-42,Item Number 42,159.68,2024-10-03,Home & Garden,0
+PROD-43,Item Number 43,1124.32,2025-01-16,Books,0
+PROD-44,Item Number 44,979.65,2024-10-13,Electronics,0
+PROD-45,Item Number 45,1274.71,2025-06-03,Books,0
+PROD-46,Item Number 46,37.81,2024-08-13,Electronics,40
+PROD-47,Item Number 47,1817.96,2025-03-07,Books,0
+PROD-48,Item Number 48,768.36,2023-05-28,Electronics,0
+PROD-49,Item Number 49,1538.39,2025-12-28,Home & Garden,0
+PROD-5,Item Number 5,1767.73,2024-09-22,Electronics,0
+PROD-50,Item Number 50,225.29,2025-09-20,Home & Garden,15
+PROD-51,Item Number 51,0.0,2025-12-28,Books,5
+PROD-52,Item Number 52,867.64,2024-11-14,Clothing,0
+PROD-53,Item Number 53,401.28,2023-12-03,Clothing,5
+PROD-54,Item Number 54,410.99,2025-12-28,Electronics,0
+PROD-55,Item Number 55,0.0,2024-07-01,Electronics,5
+PROD-56,Item Number 56,1121.24,2025-12-28,Clothing,0
+PROD-57,Item Number 57,748.39,2025-12-28,Books,0
+PROD-58,Item Number 58,343.11,2023-03-18,Home & Garden,5
+PROD-59,Item Number 59,1733.16,2025-09-09,Books,0
+PROD-6,Item Number 6,1801.98,2025-12-28,Home & Garden,0
+PROD-60,Item Number 60,1127.75,2025-12-28,Home & Garden,5
+PROD-61,Item Number 61,878.56,2025-09-20,Electronics,0
+PROD-62,Item Number 62,935.3,2024-08-19,Books,5
+PROD-63,Item Number 63,0.0,2023-12-10,Clothing,24
+PROD-64,Item Number 64,896.52,2025-12-28,Clothing,0
+PROD-65,Item Number 65,850.48,2025-12-28,Electronics,95
+PROD-66,Item Number 66,1675.17,2024-01-09,Books,0
+PROD-67,Item Number 67,1306.94,2025-11-28,Home & Garden,0
+PROD-68,Item Number 68,1559.23,2024-09-02,Clothing,0
+PROD-69,Item Number 69,1672.35,2023-09-04,Home & Garden,5
+PROD-7,Item Number 7,0.0,2023-08-01,Books,5
+PROD-70,Item Number 70,1177.77,2025-12-28,Clothing,9
+PROD-71,Item Number 71,850.54,2023-11-13,Home & Garden,0
+PROD-72,Item Number 72,0.0,2025-03-18,Clothing,0
+PROD-73,Item Number 73,1719.39,2025-12-28,Books,5
+PROD-74,Item Number 74,0.0,2023-12-17,Books,62
+PROD-75,Item Number 75,1043.33,2025-12-28,Books,0
+PROD-76,Item Number 76,60.88,2023-04-17,Home & Garden,0
+PROD-77,Item Number 77,694.62,2025-12-28,Home & Garden,5
+PROD-78,Item Number 78,1706.01,2025-12-28,Electronics,48
+PROD-79,Item Number 79,1326.64,2024-10-14,Home & Garden,3
+PROD-8,Item Number 8,256.92,2025-12-28,Electronics,5
+PROD-80,Item Number 80,1298.95,2024-03-24,Home & Garden,0
+PROD-81,Item Number 81,0.0,2025-12-28,Electronics,5
+PROD-82,Item Number 82,0.0,2025-12-28,Books,0
+PROD-83,Item Number 83,567.09,2024-07-20,Electronics,0
+PROD-84,Item Number 84,1008.8,2024-05-07,Clothing,0
+PROD-85,Item Number 85,0.0,2025-04-28,Clothing,0
+PROD-86,Item Number 86,938.84,2023-02-12,Clothing,5
+PROD-87,Item Number 87,909.94,2025-07-28,Books,96
+PROD-88,Item Number 88,1316.51,2025-12-28,Books,5
+PROD-89,Item Number 89,942.6,2023-08-07,Home & Garden,87
+PROD-9,Item Number 9,934.62,2025-12-28,Clothing,0
+PROD-90,Item Number 90,0.0,2024-11-03,Electronics,5
+PROD-91,Item Number 91,1146.76,2025-12-28,Clothing,5
+PROD-92,Item Number 92,1371.53,2024-06-25,Clothing,0
+PROD-93,Item Number 93,1932.43,2025-12-28,Clothing,0
+PROD-94,Item Number 94,485.93,2023-04-11,Electronics,5
+PROD-95,Item Number 95,1420.94,2024-02-11,Clothing,0
+PROD-96,Item Number 96,1662.36,2024-02-13,Clothing,0
+PROD-97,Item Number 97,371.67,2025-03-05,Home & Garden,0
+PROD-98,Item Number 98,454.1,2025-11-26,Books,5
+PROD-99,Item Number 99,1751.13,2024-08-26,Electronics,11

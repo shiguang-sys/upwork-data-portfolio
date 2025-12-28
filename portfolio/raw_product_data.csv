@@ -1,0 +1,211 @@
+product_id,product_name,raw_price,date_added,category,stock_count
+PROD-1,Item Number 1,715.24 USD,Unknown Date,Books,-5
+PROD-2,Item Number 2,1630.34,Unknown Date,Electronics,Out of Stock
+PROD-3,Item Number 3,27.51,2023.12.24,Clothing,-5
+PROD-4,Item Number 4,1343.35,15/7/2024,clothing,-5
+PROD-5,Item Number 5,1767.73,2024.9.22,Electronics,
+PROD-6,Item Number 6,1801.98,,Home & Garden,
+PROD-7,Item Number 7,,2023.8.1,books,-5
+PROD-8,Item Number 8,256.92,Unknown Date,electronics,-5
+PROD-9,Item Number 9,934.62 USD,,Clothing,
+PROD-10,Item Number 10,1051.55,2023-12-12,Home & Garden,
+PROD-11,Item Number 11,1575.6,2024.8.7,electronics,46
+PROD-12,Item Number 12,468.86,19/4/2023,Home & Garden,
+PROD-13,Item Number 13,1757.1 USD,21/6/2025,Electronics,
+PROD-14,Item Number 14,,,Home & Garden,
+PROD-15,Item Number 15,"696,76",Unknown Date,Home & Garden,Out of Stock
+PROD-16,Item Number 16,1087.43,,Home & Garden,
+PROD-17,Item Number 17,1671.14,Unknown Date,Electronics,5
+PROD-18,Item Number 18,1114.32 USD,13/7/2023,Home & Garden,
+PROD-19,Item Number 19,"1340,54",,Home & Garden,
+PROD-20,Item Number 20,1341.87 USD,27/11/2023,Electronics,
+PROD-21,Item Number 21,762.69,2024.10.20,Electronics,34
+PROD-22,Item Number 22,341.33,Unknown Date,Clothing,-5
+PROD-23,Item Number 23,1481.55,2023.8.8,Home & Garden,57
+PROD-24,Item Number 24,,Unknown Date,Electronics,
+PROD-25,Item Number 25,1837.44 USD,22/3/2024,home & garden,Out of Stock
+PROD-26,Item Number 26,,,electronics,
+PROD-27,Item Number 27,$ 1963.07,,Home & Garden,-5
+PROD-28,Item Number 28,801.49,Unknown Date,Electronics,
+PROD-29,Item Number 29,"663,93",Unknown Date,Clothing,Out of Stock
+PROD-30,Item Number 30,159.96,Unknown Date,Electronics,-5
+PROD-31,Item Number 31,415.78,2023.4.19,Home & Garden,-5
+PROD-32,Item Number 32,$ 136.67,20/10/2024,Clothing,-5
+PROD-33,Item Number 33,1108.46 USD,27/2/2024,Electronics,73
+PROD-34,Item Number 34,"458,17",2023-11-21,HOME & GARDEN,Out of Stock
+PROD-35,Item Number 35,1135.72,Unknown Date,electronics,-5
+PROD-36,Item Number 36,421.04,2023.11.7,books,67
+PROD-37,Item Number 37,$ 1694.53,2025-7-21,Electronics,
+PROD-38,Item Number 38,1319.62,2025.2.13,Books,
+PROD-39,Item Number 39,,2024.2.17,Home & Garden,
+PROD-40,Item Number 40,1966.57,2023.2.4,CLOTHING,
+PROD-41,Item Number 41,$ 292.32,2023.7.22,BOOKS,28
+PROD-42,Item Number 42,$ 159.68,2024.10.3,Home & Garden,
+PROD-43,Item Number 43,1124.32,2025.1.16,Books,Out of Stock
+PROD-44,Item Number 44,$ 979.65,13/10/2024,electronics,
+PROD-45,Item Number 45,1274.71,2025-6-3,Books,
+PROD-46,Item Number 46,"37,81",2024.8.13,electronics,40
+PROD-47,Item Number 47,1817.96 USD,3/7/2025,Books,Out of Stock
+PROD-48,Item Number 48,768.36,2023.5.28,electronics,
+PROD-49,Item Number 49,1538.39,Unknown Date,Home & Garden,Out of Stock
+PROD-50,Item Number 50,225.29,2025-9-20,Home & Garden,15
+PROD-51,Item Number 51,,Unknown Date,books,-5
+PROD-52,Item Number 52,867.64,14/11/2024,Clothing,Out of Stock
+PROD-53,Item Number 53,401.28,12/3/2023,CLOTHING,-5
+PROD-54,Item Number 54,410.99,Unknown Date,Electronics,Out of Stock
+PROD-55,Item Number 55,,2024-7-1,Electronics,-5
+PROD-56,Item Number 56,$ 1121.24,Unknown Date,Clothing,
+PROD-57,Item Number 57,748.39,,Books,
+PROD-58,Item Number 58,343.11,2023-3-18,Home & Garden,-5
+PROD-59,Item Number 59,1733.16,2025.9.9,books,Out of Stock
+PROD-60,Item Number 60,1127.75,,Home & Garden,-5
+PROD-61,Item Number 61,878.56,2025-9-20,ELECTRONICS,
+PROD-62,Item Number 62,$ 935.3,19/8/2024,BOOKS,-5
+PROD-63,Item Number 63,,2023-12-10,Clothing,24
+PROD-64,Item Number 64,896.52,Unknown Date,Clothing,Out of Stock
+PROD-65,Item Number 65,850.48,Unknown Date,electronics,95
+PROD-66,Item Number 66,1675.17,2024.1.9,Books,
+PROD-67,Item Number 67,"1306,94",28/11/2025,Home & Garden,
+PROD-68,Item Number 68,1559.23,2024-9-2,Clothing,Out of Stock
+PROD-69,Item Number 69,"1672,35",2023-9-4,HOME & GARDEN,-5
+PROD-70,Item Number 70,1177.77,,Clothing,9
+PROD-71,Item Number 71,850.54,2023-11-13,HOME & GARDEN,Out of Stock
+PROD-72,Item Number 72,,2025.3.18,clothing,Out of Stock
+PROD-73,Item Number 73,1719.39,Unknown Date,Books,-5
+PROD-74,Item Number 74,,17/12/2023,Books,62
+PROD-75,Item Number 75,$ 1043.33,Unknown Date,Books,Out of Stock
+PROD-76,Item Number 76,60.88,2023-4-17,Home & Garden,Out of Stock
+PROD-77,Item Number 77,694.62,,Home & Garden,-5
+PROD-78,Item Number 78,1706.01,Unknown Date,ELECTRONICS,48
+PROD-79,Item Number 79,1326.64,2024-10-14,Home & Garden,3
+PROD-80,Item Number 80,1298.95,2024.3.24,home & garden,Out of Stock
+PROD-81,Item Number 81,,Unknown Date,ELECTRONICS,-5
+PROD-82,Item Number 82,,,Books,
+PROD-83,Item Number 83,567.09,2024-7-20,ELECTRONICS,
+PROD-84,Item Number 84,1008.8,2024.5.7,Clothing,
+PROD-85,Item Number 85,,2025.4.28,Clothing,Out of Stock
+PROD-86,Item Number 86,938.84,2023.2.12,Clothing,-5
+PROD-87,Item Number 87,"909,94",28/7/2025,Books,96
+PROD-88,Item Number 88,$ 1316.51,Unknown Date,BOOKS,-5
+PROD-89,Item Number 89,942.6,2023-8-7,home & garden,87
+PROD-90,Item Number 90,,2024.11.3,Electronics,-5
+PROD-91,Item Number 91,1146.76,Unknown Date,Clothing,-5
+PROD-92,Item Number 92,"1371,53",25/6/2024,clothing,
+PROD-93,Item Number 93,1932.43,Unknown Date,Clothing,Out of Stock
+PROD-94,Item Number 94,485.93,4/11/2023,ELECTRONICS,-5
+PROD-95,Item Number 95,1420.94,2024.2.11,CLOTHING,
+PROD-96,Item Number 96,1662.36,2024-2-13,CLOTHING,
+PROD-97,Item Number 97,371.67,3/5/2025,Home & Garden,
+PROD-98,Item Number 98,454.1,2025.11.26,Books,-5
+PROD-99,Item Number 99,1751.13 USD,2024.8.26,Electronics,11
+PROD-100,Item Number 100,13.9,2024-12-26,Clothing,44
+PROD-101,Item Number 101,918.88,Unknown Date,Home & Garden,-5
+PROD-102,Item Number 102,,10/10/2024,Books,
+PROD-103,Item Number 103,1885.91,2023.9.19,Home & Garden,25
+PROD-104,Item Number 104,1519.35,Unknown Date,books,
+PROD-105,Item Number 105,$ 246.32,2024.2.5,electronics,Out of Stock
+PROD-106,Item Number 106,972.2,2024-7-5,Books,Out of Stock
+PROD-107,Item Number 107,92.43,17/1/2024,Home & Garden,
+PROD-108,Item Number 108,$ 1228.3,2024.11.10,Books,61
+PROD-109,Item Number 109,1968.66,Unknown Date,Electronics,Out of Stock
+PROD-110,Item Number 110,"791,54",Unknown Date,Clothing,Out of Stock
+PROD-111,Item Number 111,549.06,Unknown Date,home & garden,
+PROD-112,Item Number 112,957.76,2025.8.11,BOOKS,-5
+PROD-113,Item Number 113,$ 1426.68,2023-5-27,Books,Out of Stock
+PROD-114,Item Number 114,1288.77,,Books,6
+PROD-115,Item Number 115,,Unknown Date,Clothing,1
+PROD-116,Item Number 116,520.05,Unknown Date,Home & Garden,-5
+PROD-117,Item Number 117,618.43,2023-1-23,Electronics,-5
+PROD-118,Item Number 118,1449.18,2025.6.16,CLOTHING,Out of Stock
+PROD-119,Item Number 119,1840.86,2024-2-3,books,92
+PROD-120,Item Number 120,1844.55,Unknown Date,Books,-5
+PROD-121,Item Number 121,696.43,19/4/2024,BOOKS,100
+PROD-122,Item Number 122,1233.13,Unknown Date,Electronics,
+PROD-123,Item Number 123,520.29,Unknown Date,HOME & GARDEN,28
+PROD-124,Item Number 124,,2025-10-5,Clothing,
+PROD-125,Item Number 125,1981.98 USD,Unknown Date,Clothing,-5
+PROD-126,Item Number 126,$ 164.53,2025.6.16,electronics,-5
+PROD-127,Item Number 127,"1964,36",2023-6-9,Books,
+PROD-128,Item Number 128,"91,69",2023-3-25,CLOTHING,
+PROD-129,Item Number 129,1717.6,3/6/2025,Electronics,
+PROD-130,Item Number 130,"1058,19",,Electronics,-5
+PROD-131,Item Number 131,258.2,27/3/2023,Clothing,
+PROD-132,Item Number 132,,8/12/2023,home & garden,Out of Stock
+PROD-133,Item Number 133,696.69,Unknown Date,Books,38
+PROD-134,Item Number 134,1023.57 USD,2025-6-7,Electronics,8
+PROD-135,Item Number 135,846.86,Unknown Date,Home & Garden,45
+PROD-136,Item Number 136,378.12,25/12/2023,HOME & GARDEN,Out of Stock
+PROD-137,Item Number 137,$ 1770.85,Unknown Date,Clothing,
+PROD-138,Item Number 138,977.81,Unknown Date,HOME & GARDEN,
+PROD-139,Item Number 139,1204.74 USD,Unknown Date,Clothing,42
+PROD-140,Item Number 140,683.8,2025-3-22,clothing,93
+PROD-141,Item Number 141,932.13 USD,Unknown Date,Books,-5
+PROD-142,Item Number 142,,2024-1-8,Clothing,-5
+PROD-143,Item Number 143,$ 1273.11,24/8/2024,Books,63
+PROD-144,Item Number 144,,Unknown Date,books,34
+PROD-145,Item Number 145,$ 145.48,Unknown Date,Home & Garden,
+PROD-146,Item Number 146,$ 757.02,2025-7-24,Home & Garden,Out of Stock
+PROD-147,Item Number 147,,Unknown Date,Home & Garden,-5
+PROD-148,Item Number 148,1774.51 USD,,Clothing,
+PROD-149,Item Number 149,1450.6,2023-12-6,Home & Garden,-5
+PROD-150,Item Number 150,"559,59",9/2/2023,Home & Garden,
+PROD-151,Item Number 151,775.44,2025-1-25,electronics,
+PROD-152,Item Number 152,1057.95,2024.5.2,books,44
+PROD-153,Item Number 153,538.74,5/12/2023,Clothing,-5
+PROD-154,Item Number 154,1790.58 USD,2023-5-16,Clothing,Out of Stock
+PROD-155,Item Number 155,1931.24 USD,Unknown Date,Electronics,-5
+PROD-156,Item Number 156,1591.83,Unknown Date,clothing,39
+PROD-157,Item Number 157,164.11,20/4/2023,electronics,
+PROD-158,Item Number 158,$ 178.77,Unknown Date,clothing,-5
+PROD-159,Item Number 159,1172.67,,books,53
+PROD-160,Item Number 160,,,Electronics,-5
+PROD-161,Item Number 161,,2024.11.5,Electronics,-5
+PROD-162,Item Number 162,,2025.10.3,Electronics,-5
+PROD-163,Item Number 163,355.77,,BOOKS,
+PROD-164,Item Number 164,"1858,82",2025.5.3,Books,-5
+PROD-165,Item Number 165,1340.74 USD,,Clothing,-5
+PROD-166,Item Number 166,1884.29,15/10/2024,Books,Out of Stock
+PROD-167,Item Number 167,"542,64",Unknown Date,Clothing,
+PROD-168,Item Number 168,1266.36 USD,,HOME & GARDEN,Out of Stock
+PROD-169,Item Number 169,1845.94,,clothing,Out of Stock
+PROD-170,Item Number 170,699.3,2024-1-2,clothing,-5
+PROD-171,Item Number 171,691.08,28/7/2024,electronics,-5
+PROD-172,Item Number 172,1179.81,Unknown Date,Home & Garden,91
+PROD-173,Item Number 173,"1433,69",Unknown Date,Electronics,
+PROD-174,Item Number 174,$ 1401.98,Unknown Date,Clothing,Out of Stock
+PROD-175,Item Number 175,"933,56",Unknown Date,Electronics,Out of Stock
+PROD-176,Item Number 176,$ 899.22,2023-4-28,Electronics,Out of Stock
+PROD-177,Item Number 177,$ 153.87,2025.10.15,Clothing,
+PROD-178,Item Number 178,"536,71",Unknown Date,Books,71
+PROD-179,Item Number 179,844.21,2025-7-21,Clothing,-5
+PROD-180,Item Number 180,48.25,,electronics,
+PROD-181,Item Number 181,$ 1201.06,2023.11.8,Electronics,Out of Stock
+PROD-182,Item Number 182,,,CLOTHING,-5
+PROD-183,Item Number 183,$ 721.62,,Books,
+PROD-184,Item Number 184,1149.37,,electronics,Out of Stock
+PROD-185,Item Number 185,1399.97,2025-2-1,Electronics,Out of Stock
+PROD-186,Item Number 186,$ 912.06,2025-4-26,Books,1
+PROD-187,Item Number 187,279.25,2024.9.20,Books,
+PROD-188,Item Number 188,,2025-7-28,ELECTRONICS,-5
+PROD-189,Item Number 189,613.48,21/5/2024,Clothing,82
+PROD-190,Item Number 190,"1731,51",2025-1-2,books,36
+PROD-191,Item Number 191,1224.99,22/2/2023,CLOTHING,-5
+PROD-192,Item Number 192,"1364,36",19/1/2025,ELECTRONICS,25
+PROD-193,Item Number 193,611.76 USD,2024.12.22,Books,-5
+PROD-194,Item Number 194,1551.74,2024.11.6,Home & Garden,
+PROD-195,Item Number 195,601.89,2023.12.10,Electronics,-5
+PROD-196,Item Number 196,1199.25,2025-3-28,books,-5
+PROD-197,Item Number 197,1211.93,18/7/2023,Clothing,
+PROD-198,Item Number 198,1952.85,25/5/2024,Clothing,
+PROD-199,Item Number 199,$ 406.49,,Books,88
+PROD-200,Item Number 200,$ 986.71,Unknown Date,Home & Garden,-5
+PROD-96,Item Number 96,1662.36,2024-2-13,CLOTHING,
+PROD-16,Item Number 16,1087.43,,Home & Garden,
+PROD-31,Item Number 31,415.78,2023.4.19,Home & Garden,-5
+PROD-159,Item Number 159,1172.67,,books,53
+PROD-129,Item Number 129,1717.6,3/6/2025,Electronics,
+PROD-116,Item Number 116,520.05,Unknown Date,Home & Garden,-5
+PROD-70,Item Number 70,1177.77,,Clothing,9
+PROD-171,Item Number 171,691.08,28/7/2024,electronics,-5
+PROD-175,Item Number 175,"933,56",Unknown Date,Electronics,Out of Stock
+PROD-46,Item Number 46,"37,81",2024.8.13,electronics,40
